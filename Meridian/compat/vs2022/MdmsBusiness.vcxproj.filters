@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Rules">
+      <UniqueIdentifier>{9F0A2E1E-1F41-5FD2-A074-A06AD9C8D14C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Security">
+      <UniqueIdentifier>{6E077F4B-AE14-5CD5-BB66-F0094D4ED80E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Services">
+      <UniqueIdentifier>{F34A8DE0-7D38-5C63-B914-E89F53EF7292}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MdmsBusiness\MdmsBusiness.cpp" />
+    <ClCompile Include="..\..\MdmsBusiness\Rules\CreditPolicy.cpp">
+      <Filter>Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Rules\Validators.cpp">
+      <Filter>Rules</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Security\MdmsSession.cpp">
+      <Filter>Security</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Security\PermissionChecker.cpp">
+      <Filter>Security</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Services\AuditService.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Services\AuthService.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\Services\ClientFacade.cpp">
+      <Filter>Services</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsBusiness\StdAfx.cpp" />
+    <ClInclude Include="..\..\MdmsBusiness\Rules\CreditPolicy.h">
+      <Filter>Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Rules\Validators.h">
+      <Filter>Rules</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Security\MdmsSession.h">
+      <Filter>Security</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Security\PermissionChecker.h">
+      <Filter>Security</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Services\AuditService.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Services\AuthService.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\Services\ClientFacade.h">
+      <Filter>Services</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsBusiness\StdAfx.h" />
+  </ItemGroup>
+</Project>

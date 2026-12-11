@@ -1,0 +1,9 @@
+SupplierId,SupplierCode,Name,Status,LeadTimeDays,MinOrderValue,TermsId,IsPreferred,Addr1,City,Region,Postal,Country,Phone,Email,CreatedAt,CreatedBy,UpdatedAt,UpdatedBy
+1,S101,Allied Fasteners Inc,ACTIVE,5,250,1,1,10 Industrial Way,Denver,CO,80202,US,(303) 555-3000,sales@allied.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+2,S102,BlueRiver Tools,ACTIVE,7,500,2,1,21 Industrial Way,Columbus,OH,43215,US,(614) 555-3001,sales@blueriver.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+3,S103,Continental Paint,ACTIVE,10,1000,3,1,32 Industrial Way,Phoenix,AZ,85004,US,(602) 555-3002,sales@continental.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+4,S104,DuraCable Electric,ACTIVE,14,250,1,1,43 Industrial Way,Memphis,TN,38103,US,(901) 555-3003,sales@duracable.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+5,S105,Evergreen Plumbing Supply,ACTIVE,5,500,2,0,54 Industrial Way,Omaha,NE,68102,US,(402) 555-3004,sales@evergreen.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+6,S106,FlatRock Abrasives,ACTIVE,7,1000,3,0,65 Industrial Way,Chicago,IL,60601,US,(312) 555-3005,sales@flatrock.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+7,S107,GlobalSafe Equipment,ACTIVE,10,250,1,0,76 Industrial Way,Dallas,TX,75202,US,(214) 555-3006,sales@globalsafe.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+8,S108,Hartwell Garden Products,ACTIVE,14,500,2,0,87 Industrial Way,Atlanta,GA,30303,US,(404) 555-3007,sales@hartwell.example,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed

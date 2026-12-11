@@ -1,0 +1,4 @@
+PriceListId,Code,Name,ValidFrom,ValidTo,IsPromo,IsActive
+1,STANDARD,Standard list,,,0,1
+2,CONTRACT,Contract price list,,,0,1
+3,SPRING01,Spring 2001 promotion,2001-03-01 00:00:00,2001-05-31 00:00:00,1,1

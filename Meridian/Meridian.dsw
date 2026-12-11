@@ -1,0 +1,160 @@
+Microsoft Developer Studio Workspace File, Format Version 6.00
+# WARNING: DO NOT EDIT OR DELETE THIS WORKSPACE FILE!
+
+###############################################################################
+
+Project: "MdmsCommon"=.\MdmsCommon\MdmsCommon.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+}}}
+
+###############################################################################
+
+Project: "MdmsData"=.\MdmsData\MdmsData.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsBusiness"=.\MdmsBusiness\MdmsBusiness.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsData
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsClient"=.\MdmsClient\MdmsClient.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsBusiness
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsData
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsPriceBook"=.\MdmsPriceBook\MdmsPriceBook.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsAdmin"=.\MdmsAdmin\MdmsAdmin.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsBusiness
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsData
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsService"=.\MdmsService\MdmsService.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsBusiness
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsData
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Project: "MdmsTests"=.\MdmsTests\MdmsTests.dsp - Package Owner=<4>
+
+Package=<5>
+{{{
+}}}
+
+Package=<4>
+{{{
+    Begin Project Dependency
+    Project_Dep_Name MdmsBusiness
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsData
+    End Project Dependency
+    Begin Project Dependency
+    Project_Dep_Name MdmsCommon
+    End Project Dependency
+}}}
+
+###############################################################################
+
+Global:
+
+Package=<5>
+{{{
+}}}
+
+Package=<3>
+{{{
+}}}
+
+###############################################################################

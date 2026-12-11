@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Connection">
+      <UniqueIdentifier>{985C0D06-7B44-524B-8912-C1F6720E9F09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dao">
+      <UniqueIdentifier>{7EB6DE40-171C-5BE8-8E1F-8CE5BD49B8B6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dialect">
+      <UniqueIdentifier>{CFA8E479-0B1C-58E8-A39D-D9AB3015DCD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Recordsets">
+      <UniqueIdentifier>{940EFB47-10D4-5860-AB5B-08ED3DEAAC6E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MdmsData\Connection\DbConnection.cpp">
+      <Filter>Connection</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dao\CustomerDao.cpp">
+      <Filter>Dao</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dao\DaoBase.cpp">
+      <Filter>Dao</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dao\ProductDao.cpp">
+      <Filter>Dao</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dao\ReferenceDao.cpp">
+      <Filter>Dao</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dao\UserDao.cpp">
+      <Filter>Dao</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\Dialect\SqlDialect.cpp">
+      <Filter>Dialect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\MdmsData.cpp" />
+    <ClCompile Include="..\..\MdmsData\Recordsets\DbResult.cpp">
+      <Filter>Recordsets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsData\StdAfx.cpp" />
+    <ClInclude Include="..\..\MdmsData\Connection\DbConnection.h">
+      <Filter>Connection</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dao\CustomerDao.h">
+      <Filter>Dao</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dao\DaoBase.h">
+      <Filter>Dao</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dao\ProductDao.h">
+      <Filter>Dao</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dao\ReferenceDao.h">
+      <Filter>Dao</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dao\UserDao.h">
+      <Filter>Dao</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Dialect\SqlDialect.h">
+      <Filter>Dialect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\Recordsets\DbResult.h">
+      <Filter>Recordsets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsData\StdAfx.h" />
+  </ItemGroup>
+</Project>

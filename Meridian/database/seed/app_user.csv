@@ -1,0 +1,9 @@
+UserId,UserName,FullName,Email,PasswordSalt,PasswordHash,MustChange,IsActive,IsLocked,FailedLogins,LastLogin,DefaultWarehouseId,CreatedAt,CreatedBy,UpdatedAt,UpdatedBy
+1,clerk1,Casey Clerk,clerk1@meridian.example,46993deea4ac6f41,07e148ca79c3399dc555eb64100f5c25,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+2,service1,Sasha Service,service1@meridian.example,4b1eabd8b992ca18,59fc1dacf44e78e9b1747f52021817ed,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+3,whse1,Wes Warehouse,whse1@meridian.example,fa38d800c7bb57d4,9af58adf3fb23dc316050aaface647f1,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+4,purch1,Paula Purchasing,purch1@meridian.example,5735244ee518f24a,0dfd699e84e020fa1394fe353bb02ca5,0,1,0,0,,2,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+5,credit1,Connor Credit,credit1@meridian.example,f638e57d4ed0511d,78ca0ff022a3e98638065f19d5c7afbc,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+6,salesmgr1,Sam Manager,salesmgr1@meridian.example,88eb2a59559494e7,07ba4106e06d90f532b7de03ef4ae4a6,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+7,auditor1,Avery Auditor,auditor1@meridian.example,1300f1ab17727f10,81fa8724d241054169b4b21c95c013c0,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+8,admin,System Administrator,admin@meridian.example,a2e1f5792d2ba6f6,00bbd732bff00ee4b1228166ef31b3af,0,1,0,0,,1,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed

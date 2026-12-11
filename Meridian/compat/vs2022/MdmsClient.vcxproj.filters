@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Documents">
+      <UniqueIdentifier>{A64FA2B3-2A51-5C51-AA50-1B2D6FB516F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{A8E329D1-A83F-528A-88C8-A11B9F07BD04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Common">
+      <UniqueIdentifier>{E0AF577D-4B42-5B49-A6A7-943F014490FD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Home">
+      <UniqueIdentifier>{290FDCF0-801D-58A8-875D-53E102941BE7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI\Login">
+      <UniqueIdentifier>{DDBA6962-41ED-536A-8D6C-00695217A96D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="res">
+      <UniqueIdentifier>{74F259DA-4A21-55F0-9BEA-56C32193925D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MdmsClient\ChildFrm.cpp" />
+    <ClCompile Include="..\..\MdmsClient\Documents\MdmsDoc.cpp">
+      <Filter>Documents</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\MainFrm.cpp" />
+    <ClCompile Include="..\..\MdmsClient\MdmsClient.cpp" />
+    <ClCompile Include="..\..\MdmsClient\StdAfx.cpp" />
+    <ClCompile Include="..\..\MdmsClient\UI\Common\DetailDlg.cpp">
+      <Filter>UI\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\UI\Common\FindDlg.cpp">
+      <Filter>UI\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\UI\Common\GridView.cpp">
+      <Filter>UI\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\UI\Home\DashboardView.cpp">
+      <Filter>UI\Home</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\UI\Login\ChangePwdDlg.cpp">
+      <Filter>UI\Login</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsClient\UI\Login\LoginDlg.cpp">
+      <Filter>UI\Login</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\MdmsClient\ChildFrm.h" />
+    <ClInclude Include="..\..\MdmsClient\Documents\MdmsDoc.h">
+      <Filter>Documents</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\MainFrm.h" />
+    <ClInclude Include="..\..\MdmsClient\MdmsClient.h" />
+    <ClInclude Include="..\..\MdmsClient\resource.h" />
+    <ClInclude Include="..\..\MdmsClient\StdAfx.h" />
+    <ClInclude Include="..\..\MdmsClient\UI\Common\DetailDlg.h">
+      <Filter>UI\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\UI\Common\FindDlg.h">
+      <Filter>UI\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\UI\Common\GridView.h">
+      <Filter>UI\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\UI\Home\DashboardView.h">
+      <Filter>UI\Home</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\UI\Login\ChangePwdDlg.h">
+      <Filter>UI\Login</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsClient\UI\Login\LoginDlg.h">
+      <Filter>UI\Login</Filter>
+    </ClInclude>
+    <ResourceCompile Include="..\..\MdmsClient\MdmsClient.rc" />
+    <Image Include="..\..\MdmsClient\res\MdmsClient.ico">
+      <Filter>res</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

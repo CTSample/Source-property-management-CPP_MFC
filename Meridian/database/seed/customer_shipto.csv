@@ -1,0 +1,35 @@
+ShipToId,CustomerId,Code,Name,Addr1,Addr2,City,Region,Postal,Country,Phone,IsDefault,IsActive
+1,1,MAIN,Apex Hardware - Main,100 Main Street,,Chicago,IL,60601,US,,1,1
+2,1,YARD,Apex Hardware - Yard,900 Depot Road,,Chicago,IL,60601,US,,0,1
+3,2,MAIN,Brightway Supply - Main,107 Main Street,,Dallas,TX,75202,US,,1,1
+4,3,MAIN,Cardinal Builders - Main,114 Main Street,,Atlanta,GA,30303,US,,1,1
+5,4,MAIN,Delta Fastener - Main,121 Main Street,,Denver,CO,80202,US,,1,1
+6,4,YARD,Delta Fastener - Yard,903 Depot Road,,Denver,CO,80202,US,,0,1
+7,5,MAIN,Eastside Lumber - Main,128 Main Street,,Columbus,OH,43215,US,,1,1
+8,6,MAIN,Foxglove Garden Centre - Main,135 Main Street,,Phoenix,AZ,85004,US,,1,1
+9,7,MAIN,Granite State Tools - Main,142 Main Street,,Memphis,TN,38103,US,,1,1
+10,7,YARD,Granite State Tools - Yard,906 Depot Road,,Memphis,TN,38103,US,,0,1
+11,8,MAIN,Harbor Electric - Main,149 Main Street,,Omaha,NE,68102,US,,1,1
+12,9,MAIN,Ironwood Contractors - Main,156 Main Street,,Chicago,IL,60601,US,,1,1
+13,10,MAIN,Juniper Home Store - Main,163 Main Street,,Dallas,TX,75202,US,,1,1
+14,10,YARD,Juniper Home Store - Yard,909 Depot Road,,Dallas,TX,75202,US,,0,1
+15,11,MAIN,Keystone Plumbing - Main,170 Main Street,,Atlanta,GA,30303,US,,1,1
+16,12,MAIN,Lakeshore Industrial - Main,177 Main Street,,Denver,CO,80202,US,,1,1
+17,13,MAIN,Maple Street Hardware - Main,184 Main Street,,Columbus,OH,43215,US,,1,1
+18,13,YARD,Maple Street Hardware - Yard,912 Depot Road,,Columbus,OH,43215,US,,0,1
+19,14,MAIN,Northgate Maintenance - Main,191 Main Street,,Phoenix,AZ,85004,US,,1,1
+20,15,MAIN,Oakridge School District - Main,198 Main Street,,Memphis,TN,38103,US,,1,1
+21,16,MAIN,Pinnacle Roofing - Main,205 Main Street,,Omaha,NE,68102,US,,1,1
+22,16,YARD,Pinnacle Roofing - Yard,915 Depot Road,,Omaha,NE,68102,US,,0,1
+23,17,MAIN,Quarry Road Supply - Main,212 Main Street,,Chicago,IL,60601,US,,1,1
+24,18,MAIN,Redline Auto Parts - Main,219 Main Street,,Dallas,TX,75202,US,,1,1
+25,19,MAIN,Summit Paint Co - Main,226 Main Street,,Atlanta,GA,30303,US,,1,1
+26,19,YARD,Summit Paint Co - Yard,918 Depot Road,,Atlanta,GA,30303,US,,0,1
+27,20,MAIN,Tri-County Facilities - Main,233 Main Street,,Denver,CO,80202,US,,1,1
+28,21,MAIN,Union Yard Builders - Main,240 Main Street,,Columbus,OH,43215,US,,1,1
+29,22,MAIN,Valley Farm Supply - Main,247 Main Street,,Phoenix,AZ,85004,US,,1,1
+30,22,YARD,Valley Farm Supply - Yard,921 Depot Road,,Phoenix,AZ,85004,US,,0,1
+31,23,MAIN,Westfield Hardware - Main,254 Main Street,,Memphis,TN,38103,US,,1,1
+32,24,MAIN,Yellowpine Cabinets - Main,261 Main Street,,Omaha,NE,68102,US,,1,1
+33,25,MAIN,Zenith Electric - Main,268 Main Street,,Chicago,IL,60601,US,,1,1
+34,25,YARD,Zenith Electric - Yard,924 Depot Road,,Chicago,IL,60601,US,,0,1

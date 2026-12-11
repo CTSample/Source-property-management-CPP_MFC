@@ -1,0 +1,200 @@
+//Microsoft Visual C++ style resource script for MdmsClient.
+//
+#include "resource.h"
+#include "afxres.h"
+
+#pragma code_page(1252)
+
+/////////////////////////////////////////////////////////////////////////////
+// Icon, menus, accelerators
+
+IDR_MAINFRAME           ICON    "res\\MdmsClient.ico"
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Change password...",         ID_FILE_CHANGEPWD
+        MENUITEM "&Sign out / switch user",     ID_FILE_SIGNOUT
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Navigate"
+    BEGIN
+        MENUITEM "&Dashboard\tCtrl+D",          ID_NAV_DASHBOARD
+        MENUITEM SEPARATOR
+        MENUITEM "&Customers",                  ID_NAV_CUSTOMERS
+        MENUITEM "&Products",                   ID_NAV_PRODUCTS
+        MENUITEM "&Stock levels",               ID_NAV_STOCK
+        MENUITEM "&Warehouses",                 ID_NAV_WAREHOUSES
+        MENUITEM SEPARATOR
+        MENUITEM "&Users",                      ID_NAV_USERS
+        MENUITEM "&Audit log",                  ID_NAV_AUDIT
+        MENUITEM "&Login history",              ID_NAV_LOGINS
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Refresh\tF5",                ID_VIEW_REFRESH
+        MENUITEM "&Find...\tCtrl+F",            ID_VIEW_FIND
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "Tile &Horizontally",          ID_WINDOW_TILE_HORZ
+        MENUITEM "Tile &Vertically",            ID_WINDOW_TILE_VERT
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About Meridian DMS...",      ID_APP_ABOUT
+    END
+END
+
+IDR_MDMSTYPE MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Change password...",         ID_FILE_CHANGEPWD
+        MENUITEM "&Sign out / switch user",     ID_FILE_SIGNOUT
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Navigate"
+    BEGIN
+        MENUITEM "&Dashboard\tCtrl+D",          ID_NAV_DASHBOARD
+        MENUITEM SEPARATOR
+        MENUITEM "&Customers",                  ID_NAV_CUSTOMERS
+        MENUITEM "&Products",                   ID_NAV_PRODUCTS
+        MENUITEM "&Stock levels",               ID_NAV_STOCK
+        MENUITEM "&Warehouses",                 ID_NAV_WAREHOUSES
+        MENUITEM SEPARATOR
+        MENUITEM "&Users",                      ID_NAV_USERS
+        MENUITEM "&Audit log",                  ID_NAV_AUDIT
+        MENUITEM "&Login history",              ID_NAV_LOGINS
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Refresh\tF5",                ID_VIEW_REFRESH
+        MENUITEM "&Find...\tCtrl+F",            ID_VIEW_FIND
+    END
+    POPUP "&Window"
+    BEGIN
+        MENUITEM "&Cascade",                    ID_WINDOW_CASCADE
+        MENUITEM "Tile &Horizontally",          ID_WINDOW_TILE_HORZ
+        MENUITEM "Tile &Vertically",            ID_WINDOW_TILE_VERT
+        MENUITEM "&Arrange Icons",              ID_WINDOW_ARRANGE
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About Meridian DMS...",      ID_APP_ABOUT
+    END
+END
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    VK_F5,  ID_VIEW_REFRESH,    VIRTKEY
+    "F",    ID_VIEW_FIND,       VIRTKEY, CONTROL
+    "D",    ID_NAV_DASHBOARD,   VIRTKEY, CONTROL
+END
+
+IDR_MDMSTYPE ACCELERATORS
+BEGIN
+    VK_F5,  ID_VIEW_REFRESH,    VIRTKEY
+    "F",    ID_VIEW_FIND,       VIRTKEY, CONTROL
+    "D",    ID_NAV_DASHBOARD,   VIRTKEY, CONTROL
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// Dialogs
+
+IDD_LOGIN DIALOGEX 0, 0, 236, 178
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Meridian DMS - Sign in"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Meridian Distribution Co. - order, stock and invoice management",IDC_STATIC,14,10,208,18
+    LTEXT           "&User name:",IDC_STATIC,14,34,60,8
+    EDITTEXT        IDC_LOGIN_USER,14,44,208,14,ES_AUTOHSCROLL
+    LTEXT           "&Password:",IDC_STATIC,14,66,60,8
+    EDITTEXT        IDC_LOGIN_PASSWORD,14,76,208,14,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "",IDC_LOGIN_ERROR,14,96,208,18
+    LTEXT           "",IDC_LOGIN_HINT,14,118,208,28
+    DEFPUSHBUTTON   "Sign in",IDOK,110,154,60,16
+    PUSHBUTTON      "Exit",IDCANCEL,176,154,46,16
+END
+
+IDD_ABOUT DIALOG 0, 0, 236, 112
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Meridian DMS"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "",IDC_ABOUT_TEXT,14,12,208,72
+    DEFPUSHBUTTON   "OK",IDOK,172,90,50,14
+END
+
+IDD_DETAIL DIALOG 0, 0, 330, 224
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Details"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    EDITTEXT        IDC_DETAIL_TEXT,7,7,316,194,ES_MULTILINE | ES_AUTOVSCROLL | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
+    DEFPUSHBUTTON   "Close",IDOK,273,205,50,14
+END
+
+IDD_CHANGEPWD DIALOG 0, 0, 220, 156
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Change password"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "",IDC_PWD_INFO,12,8,196,18
+    LTEXT           "&Current password:",IDC_STATIC,12,30,100,8
+    EDITTEXT        IDC_PWD_OLD,12,40,196,14,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "&New password:",IDC_STATIC,12,60,100,8
+    EDITTEXT        IDC_PWD_NEW,12,70,196,14,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "C&onfirm new password:",IDC_STATIC,12,90,100,8
+    EDITTEXT        IDC_PWD_CONFIRM,12,100,196,14,ES_PASSWORD | ES_AUTOHSCROLL
+    LTEXT           "",IDC_PWD_ERROR,12,118,196,16
+    DEFPUSHBUTTON   "OK",IDOK,102,136,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,158,136,50,14
+END
+
+IDD_FIND DIALOG 0, 0, 220, 70
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Find"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "Show only rows that match this text (leave empty to show all):",IDC_STATIC,12,8,196,16
+    EDITTEXT        IDC_FIND_TEXT,12,28,196,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,102,50,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,158,50,50,14
+END
+
+/////////////////////////////////////////////////////////////////////////////
+// String tables
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "Meridian DMS"
+    IDR_MDMSTYPE            "\nMeridian\nMeridian\n\n\nMeridian.Document\nMeridian Document"
+END
+
+STRINGTABLE
+BEGIN
+    ID_NAV_DASHBOARD        "Open the dashboard\nDashboard"
+    ID_NAV_CUSTOMERS        "Open the customer list\nCustomers"
+    ID_NAV_PRODUCTS         "Open the product list\nProducts"
+    ID_NAV_STOCK            "Open stock levels by warehouse\nStock"
+    ID_NAV_USERS            "Open the user list\nUsers"
+    ID_NAV_AUDIT            "Open the audit log\nAudit log"
+    ID_NAV_LOGINS           "Open the login history\nLogin history"
+    ID_NAV_WAREHOUSES       "Open the warehouse list\nWarehouses"
+    ID_FILE_SIGNOUT         "Sign out and sign in as another user\nSign out"
+    ID_FILE_CHANGEPWD       "Change your password\nChange password"
+    ID_VIEW_REFRESH         "Reload the data of this window\nRefresh"
+    ID_VIEW_FIND            "Filter the rows of this window\nFind"
+    ID_INDICATOR_USER       "admin - System Administrator"
+    ID_INDICATOR_ROLE       "SYSTEM_ADMIN"
+    ID_INDICATOR_DB         "Jet: meridian.mdb"
+    ID_INDICATOR_CLOCK      "0000-00-00 00:00:00"
+END

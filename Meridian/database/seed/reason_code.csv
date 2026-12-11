@@ -1,0 +1,10 @@
+ReasonId,Code,Category,Description
+1,ADJ_COUNT,ADJUST,Stock-take correction
+2,ADJ_DAMAGE,ADJUST,Damaged in warehouse
+3,ADJ_LOSS,ADJUST,Lost / missing
+4,RET_DEFECT,RETURN,Defective on arrival
+5,RET_WRONG,RETURN,Wrong item shipped
+6,RET_OVER,RETURN,Customer over-ordered
+7,HOLD_CREDIT,HOLD,Credit limit exceeded
+8,HOLD_OVERDUE,HOLD,Overdue invoices
+9,XFER_BAL,TRANSFER,Stock balancing

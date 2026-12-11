@@ -1,0 +1,9 @@
+RoleId,RoleCode,Description
+1,ORDER_CLERK,Order-entry clerk
+2,CUSTOMER_SERVICE,Customer-service representative
+3,WAREHOUSE,Warehouse staff
+4,PURCHASING,Purchasing agent
+5,CREDIT_CONTROL,Credit controller / receivables
+6,SALES_MANAGER,Sales manager
+7,AUDITOR,Auditor (read-only)
+8,SYSTEM_ADMIN,System administrator

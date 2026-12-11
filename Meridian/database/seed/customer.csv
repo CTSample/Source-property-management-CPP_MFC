@@ -1,0 +1,26 @@
+CustomerId,CustomerCode,Name,TradeName,GroupId,Status,TaxExempt,TaxCertNo,BillAddr1,BillAddr2,BillCity,BillRegion,BillPostal,BillCountry,Phone,Fax,Email,Website,Salesperson,PriceListId,TermsId,CreditLimit,HoldReason,Notes,CreatedAt,CreatedBy,UpdatedAt,UpdatedBy
+1,C1001,Apex Hardware,,1,ACTIVE,0,,100 Main Street,,Chicago,IL,60601,US,(312) 555-1000,,orders@apex.example,,J. Mercer,1,1,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+2,C1002,Brightway Supply,,2,ACTIVE,0,,107 Main Street,,Dallas,TX,75202,US,(214) 555-1013,,orders@brightway.example,,P. Alvarez,2,2,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+3,C1003,Cardinal Builders,,3,ACTIVE,0,,114 Main Street,,Atlanta,GA,30303,US,(404) 555-1026,,orders@cardinal.example,,R. Okafor,2,3,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+4,C1004,Delta Fastener,,4,ACTIVE,1,EX-00703,121 Main Street,,Denver,CO,80202,US,(303) 555-1039,,orders@delta.example,,T. Lindqvist,1,1,50000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+5,C1005,Eastside Lumber,,1,ACTIVE,0,,128 Main Street,,Columbus,OH,43215,US,(614) 555-1052,,orders@eastside.example,,J. Mercer,1,5,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+6,C1006,Foxglove Garden Centre,,2,ACTIVE,0,,135 Main Street,,Phoenix,AZ,85004,US,(602) 555-1065,,orders@foxglove.example,,P. Alvarez,2,1,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+7,C1007,Granite State Tools,,3,ACTIVE,0,,142 Main Street,,Memphis,TN,38103,US,(901) 555-1078,,orders@granite.example,,R. Okafor,2,2,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+8,C1008,Harbor Electric,,4,ON_HOLD,1,EX-00707,149 Main Street,,Omaha,NE,68102,US,(402) 555-1091,,orders@harbor.example,,T. Lindqvist,1,3,50000,Overdue invoices,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+9,C1009,Ironwood Contractors,,1,ACTIVE,0,,156 Main Street,,Chicago,IL,60601,US,(312) 555-1104,,orders@ironwood.example,,J. Mercer,1,1,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+10,C1010,Juniper Home Store,,2,ACTIVE,0,,163 Main Street,,Dallas,TX,75202,US,(214) 555-1117,,orders@juniper.example,,P. Alvarez,2,5,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+11,C1011,Keystone Plumbing,,3,ACTIVE,0,,170 Main Street,,Atlanta,GA,30303,US,(404) 555-1130,,orders@keystone.example,,R. Okafor,2,1,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+12,C1012,Lakeshore Industrial,,4,ACTIVE,1,EX-00711,177 Main Street,,Denver,CO,80202,US,(303) 555-1143,,orders@lakeshore.example,,T. Lindqvist,1,2,50000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+13,C1013,Maple Street Hardware,,1,ACTIVE,0,,184 Main Street,,Columbus,OH,43215,US,(614) 555-1156,,orders@maple.example,,J. Mercer,1,3,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+14,C1014,Northgate Maintenance,,2,ACTIVE,0,,191 Main Street,,Phoenix,AZ,85004,US,(602) 555-1169,,orders@northgate.example,,P. Alvarez,2,1,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+15,C1015,Oakridge School District,,3,ACTIVE,0,,198 Main Street,,Memphis,TN,38103,US,(901) 555-1182,,orders@oakridge.example,,R. Okafor,2,5,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+16,C1016,Pinnacle Roofing,,4,ACTIVE,1,EX-00715,205 Main Street,,Omaha,NE,68102,US,(402) 555-1195,,orders@pinnacle.example,,T. Lindqvist,1,1,50000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+17,C1017,Quarry Road Supply,,1,ACTIVE,0,,212 Main Street,,Chicago,IL,60601,US,(312) 555-1208,,orders@quarry.example,,J. Mercer,1,2,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+18,C1018,Redline Auto Parts,,2,ACTIVE,0,,219 Main Street,,Dallas,TX,75202,US,(214) 555-1221,,orders@redline.example,,P. Alvarez,2,3,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+19,C1019,Summit Paint Co,,3,ACTIVE,0,,226 Main Street,,Atlanta,GA,30303,US,(404) 555-1234,,orders@summit.example,,R. Okafor,2,1,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+20,C1020,Tri-County Facilities,,4,ACTIVE,1,EX-00719,233 Main Street,,Denver,CO,80202,US,(303) 555-1247,,orders@tri-county.example,,T. Lindqvist,1,5,50000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+21,C1021,Union Yard Builders,,1,ACTIVE,0,,240 Main Street,,Columbus,OH,43215,US,(614) 555-1260,,orders@union.example,,J. Mercer,1,1,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+22,C1022,Valley Farm Supply,,2,ACTIVE,0,,247 Main Street,,Phoenix,AZ,85004,US,(602) 555-1273,,orders@valley.example,,P. Alvarez,2,2,10000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+23,C1023,Westfield Hardware,,3,ACTIVE,0,,254 Main Street,,Memphis,TN,38103,US,(901) 555-1286,,orders@westfield.example,,R. Okafor,2,3,25000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+24,C1024,Yellowpine Cabinets,,4,INACTIVE,1,EX-00723,261 Main Street,,Omaha,NE,68102,US,(402) 555-1299,,orders@yellowpine.example,,T. Lindqvist,1,1,50000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed
+25,C1025,Zenith Electric,,1,ACTIVE,0,,268 Main Street,,Chicago,IL,60601,US,(312) 555-1312,,orders@zenith.example,,J. Mercer,1,5,5000,,,2001-01-02 08:00:00,seed,2001-01-02 08:00:00,seed

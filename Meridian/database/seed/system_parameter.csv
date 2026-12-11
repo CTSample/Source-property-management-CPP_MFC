@@ -1,0 +1,20 @@
+ParamId,Category,ParamKey,ParamValue,DataType,Description
+1,General,Company.Name,Meridian Distribution Co.,STRING,Company name on documents
+2,General,Company.Currency,USD,STRING,Reporting currency
+3,General,Session.IdleMinutes,30,INT,Idle logout minutes
+4,General,Session.WarnSeconds,60,INT,Warning before idle logout
+5,Security,Login.MaxFailures,5,INT,Failed logins before lockout
+6,Security,Password.MinLength,6,INT,Minimum password length
+7,Sales,Order.AllowBackorder,TRUE,BOOL,Allow partial allocation with back-order
+8,Sales,Order.CreditCheck,TRUE,BOOL,Credit check on confirmation
+9,Sales,Order.QuoteValidDays,30,INT,Quote validity
+10,Sales,Credit.OverdueTolerance,10,INT,Days overdue tolerated before hold
+11,Sales,Pricing.RoundingScale,2,INT,Decimal places for unit price
+12,Inventory,Allocation.Policy,FULL_ONLY,STRING,"FULL_ONLY, PARTIAL or NONE"
+13,Inventory,Costing.Method,WAVG,STRING,Weighted average costing
+14,Purchasing,PO.ApprovalThreshold,5000.00,MONEY,POs above this need approval
+15,Purchasing,Reorder.CoverDays,21,INT,Days of cover for suggestions
+16,Finance,Export.Layout,FIXED80,STRING,Accounting export layout
+17,Finance,Period.CurrentYear,2001,INT,Current fiscal year
+18,Jobs,Edi.InboxPath,data\edi\inbox,STRING,EDI drop folder
+19,Jobs,Log.RetentionDays,30,INT,Log retention

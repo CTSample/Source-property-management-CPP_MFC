@@ -1,0 +1,4 @@
+WarehouseId,Code,Name,Address1,City,Region,PostalCode,IsActive
+1,WH01,Chicago Main DC,4100 Industrial Pkwy,Chicago,IL,60632,1
+2,WH02,Dallas Regional DC,880 Commerce Dr,Dallas,TX,75201,1
+3,WH03,Atlanta Cross-Dock,215 Freight Ln,Atlanta,GA,30301,1

@@ -1,0 +1,6 @@
+TermsId,Code,Description,DueDays,DiscountPct,DiscountDays
+1,NET30,Net 30 days,30,0,0
+2,NET15,Net 15 days,15,0,0
+3,2/10N30,"2% 10 days, net 30",30,0.02,10
+4,COD,Cash on delivery,0,0,0
+5,NET60,Net 60 days,60,0,0

@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.ncb
+*.opt
+*.plg
+*.aps
+*.user
+*.pch
+*.pdb
+*.ilk
+logs/
+dist/
+data/*.mdb
+data/*.ldb
+data/*.mpb

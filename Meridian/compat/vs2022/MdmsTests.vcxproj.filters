@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Unit">
+      <UniqueIdentifier>{2C51B430-E858-56B8-B92C-4AE0B418DA87}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MdmsTests\StdAfx.cpp" />
+    <ClCompile Include="..\..\MdmsTests\TestMain.cpp" />
+    <ClCompile Include="..\..\MdmsTests\Unit\BusinessTests.cpp">
+      <Filter>Unit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsTests\Unit\CommonTests.cpp">
+      <Filter>Unit</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\MdmsTests\StdAfx.h" />
+    <ClInclude Include="..\..\MdmsTests\TestFramework.h" />
+  </ItemGroup>
+</Project>

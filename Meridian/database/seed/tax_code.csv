@@ -1,0 +1,4 @@
+TaxCodeId,Code,Description,Rate,IsExempt
+1,STD,Standard sales tax 7.25%,0.0725,0
+2,RED,Reduced rate 4.00%,0.04,0
+3,EXEMPT,Tax exempt,0,1

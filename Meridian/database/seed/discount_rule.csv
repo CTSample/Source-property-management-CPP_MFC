@@ -1,0 +1,5 @@
+RuleId,Name,RuleType,CategoryId,GroupId,MinQty,DiscountPct,ValidFrom,ValidTo,IsActive
+1,Fasteners 10+ boxes,QTY_BREAK,1,,10,0.05,,,1
+2,Fasteners 50+ boxes,QTY_BREAK,1,,50,0.1,,,1
+3,Paint 12+ gallons,QTY_BREAK,3,,12,0.07,,,1
+4,Industrial group extra,GROUP,,3,0,0.02,,,1

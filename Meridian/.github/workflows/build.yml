@@ -1,0 +1,15 @@
+# NOT YET EXECUTED. Compatibility build of the VC6-style sources with a current toolset (spec 14.4).
+name: build
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/verify_project.py
+  msbuild:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - run: msbuild compat/vs2022/MdmsTests.vcxproj /p:Configuration=Release /p:Platform=Win32

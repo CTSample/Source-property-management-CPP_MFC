@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meridian DMS - Technology Stack Report</title>
+  <style>
+    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172b3b; background: #f3f6f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.55; }
+    header { background: #16324f; color: #fff; padding: 48px 24px; }
+    header > div, main, footer { max-width: 1080px; margin: auto; }
+    h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+    header p { color: #d7e5ef; max-width: 750px; margin-bottom: 0; }
+    .eyebrow { color: #9ed5e8; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    main { padding: 28px 20px 48px; }
+    section { background: #fff; border: 1px solid #dfe7ed; border-radius: 12px; margin-bottom: 20px; padding: 24px; }
+    h2 { color: #16324f; margin: 0 0 14px; font-size: 1.4rem; }
+    h3 { margin: 20px 0 8px; font-size: 1.05rem; }
+    p { margin: 8px 0 14px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .card { background: #fff; border: 1px solid #dfe7ed; border-radius: 10px; padding: 16px; }
+    .card strong { display: block; color: #16324f; font-size: 1.25rem; }
+    .card span { font-size: .85rem; color: #506575; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 590px; }
+    th, td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #e6edf2; }
+    th { color: #526878; font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
+    tr:last-child td { border-bottom: 0; }
+    code { background: #eef4f7; border-radius: 4px; padding: 2px 5px; font-size: .9em; overflow-wrap: anywhere; }
+    a { color: #17628b; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 7px 0; }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; }
+    .flow span { background: #edf5f8; border: 1px solid #d6e8ee; border-radius: 8px; padding: 10px 12px; font-size: .9rem; font-weight: 600; }
+    .flow b { color: #668393; }
+    .note { border-left: 4px solid #d9902b; background: #fff7e9; padding: 12px 16px; border-radius: 4px; }
+    .muted { color: #526878; font-size: .9rem; }
+    footer { padding: 0 20px 32px; color: #526878; font-size: .85rem; }
+    @media print { body { background: #fff; } header { padding: 20px; print-color-adjust: exact; } section, .card { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="eyebrow">Technology stack report</div>
+      <h1>Meridian DMS<br>C++ / MFC Desktop Client</h1>
+      <p>Source-based inventory of the native Windows application and its data tier. Prepared 2026-12-10.</p>
+    </div>
+  </header>
+  <main>
+    <div class="cards">
+      <div class="card"><strong>C++ / MFC</strong><span>Native Win32 MDI client</span></div>
+      <div class="card"><strong>VC6 SP5 / MFC 4.2</strong><span>Design target (2001)</span></div>
+      <div class="card"><strong>VS 2022 v143</strong><span>Toolset actually built with</span></div>
+      <div class="card"><strong>ODBC</strong><span>Jet 4.0 and SQL Server 2000</span></div>
+    </div>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Meridian DMS is a native Windows desktop application written in 2001-era C++ and MFC. It is not a web or cross-platform application. The
+      implemented slice covers a modal sign-in, a dashboard with live database counts, and seven list screens (customers, products, stock levels, warehouses,
+      users, audit log, login history). The order, allocation, invoicing, purchasing and reporting modules of the specification are not built yet. The client has no
+      server: the business tier is a DLL loaded into each client process, and each client talks to the database directly over ODBC.</p>
+      <div class="flow" aria-label="Application architecture">
+        <span>MFC client (MDI)</span><b aria-hidden="true">&rarr;</b>
+        <span>Business DLL + facade</span><b aria-hidden="true">&rarr;</b>
+        <span>Data DLL (ODBC)</span><b aria-hidden="true">&rarr;</b>
+        <span>Jet 4.0 / SQL Server 2000</span>
+      </div>
+      <p class="muted">Sources: <a href="../../README.md">README</a>, <a href="../architecture.md">architecture.md</a>, <a href="../../MdmsBusiness/Services/ClientFacade.h">client facade</a>.</p>
+    </section>
+
+    <section>
+      <h2>Client and runtime stack</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Layer</th><th>Technology / configuration</th><th>Role and evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Language</td><td>C++ (pre-standard style): no templates beyond MFC collections, no <code>auto</code>, no lambdas, no STL, loop variables declared before <code>for</code></td><td>Written for the Visual C++ 6.0 compiler; <code>tools/verify_project.py</code> rejects later constructs. <a href="../../tools/verify_project.py">verify_project.py</a></td></tr>
+            <tr><td>Framework</td><td>MFC 4.2 style: <code>CWinApp</code>, <code>CMDIFrameWnd</code>, <code>CMultiDocTemplate</code>, <code>CListView</code>, <code>CDialog</code>, message maps</td><td>One document/view pair per screen; one list view class serves seven tables. <a href="../../MdmsClient/MdmsClient.cpp">MdmsClient.cpp</a> &middot; <a href="../../MdmsClient/UI/Common/GridView.cpp">GridView.cpp</a></td></tr>
+            <tr><td>Project layout</td><td>8 projects: 3 MFC extension DLLs (<code>MdmsCommon</code>, <code>MdmsData</code>, <code>MdmsBusiness</code>), the client EXE, a console test EXE, and 3 empty scaffolds (price book, admin tool, scheduler service)</td><td>Layering Common &rarr; Data &rarr; Business &rarr; UI is checked by the static verifier. <a href="../../Meridian.dsw">Meridian.dsw</a></td></tr>
+            <tr><td>Character set</td><td>ANSI / MBCS, <code>_T()</code> string macros</td><td>No Unicode build. <a href="../../MdmsCommon/Compat2001.h">Compat2001.h</a></td></tr>
+            <tr><td>Build</td><td>Authentic: VC6 <code>.dsp/.dsw</code>. Working: generated MSBuild <code>.vcxproj/.sln</code> with toolset v143, dynamic MFC, Win32</td><td>The compat profile is generated from the <code>.dsp</code> file lists. <a href="../../tools/generate_compat_projects.py">generate_compat_projects.py</a> &middot; <a href="../../scripts/build.ps1">build.ps1</a></td></tr>
+            <tr><td>Data access</td><td>ODBC through MFC <code>CDatabase</code> and <code>CRecordset</code>; text SQL; one connection per thread</td><td>Every value is read as text once per row and converted by typed getters, so Jet and SQL Server share code. <a href="../../MdmsData/Connection/DbConnection.cpp">DbConnection.cpp</a> &middot; <a href="../../MdmsData/Recordsets/DbResult.cpp">DbResult.cpp</a></td></tr>
+            <tr><td>SQL dialects</td><td>One <code>CSqlDialect</code> class for dates, booleans, <code>Now()</code> vs <code>GETDATE()</code>, string concatenation, null handling</td><td>Unit-tested without a database. <a href="../../MdmsData/Dialect/SqlDialect.cpp">SqlDialect.cpp</a></td></tr>
+            <tr><td>Security</td><td>Salted MD5 through Windows CryptoAPI (<code>CALG_MD5</code>); roles and 31 permission codes checked in the business tier; lockout after 5 failures; idle sign-out after 30 minutes</td><td>Period-authentic and weak by modern standards; see the limitations document. <a href="../../MdmsCommon/Infrastructure/Crypto.cpp">Crypto.cpp</a> &middot; <a href="../../MdmsBusiness/Services/AuthService.cpp">AuthService.cpp</a></td></tr>
+            <tr><td>Logging</td><td>Daily rolling text file <code>logs\mdms-YYYYMMDD.log</code>, critical-section protected</td><td>No passwords, salts or hashes are logged. <a href="../../MdmsCommon/Infrastructure/Logger.cpp">Logger.cpp</a></td></tr>
+            <tr><td>Configuration</td><td>INI file read with <code>GetPrivateProfileString</code></td><td><a href="../../config/MeridianDMS.ini">MeridianDMS.ini</a> &middot; <a href="../../config/permissions.ini">permissions.ini</a></td></tr>
+            <tr><td>Threading</td><td>Critical sections around the logger, session and event hub; <code>AfxBeginThread</code> workers are planned, none exist yet</td><td><a href="../../MdmsCommon/Infrastructure/EventHub.cpp">EventHub.cpp</a></td></tr>
+            <tr><td>Tests</td><td>Own header-only framework (<code>MDMS_TEST</code>), 63 unit tests, console runner</td><td>No external test library. <a href="../../MdmsTests/TestFramework.h">TestFramework.h</a> &middot; <a href="../test-plan.md">test-plan.md</a></td></tr>
+            <tr><td>Third-party libraries</td><td>None</td><td>Only Windows and MFC components. <a href="../dependency-and-technology-inventory.md">inventory</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Data tier</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Component</th><th>Technology</th><th>Purpose</th></tr></thead>
+          <tbody>
+            <tr><td>Default database</td><td>Microsoft Jet 4.0 file <code>data\meridian.mdb</code> (created by a PowerShell script through ADOX)</td><td>Zero-install demo database; the Jet engine runs inside each client process.</td></tr>
+            <tr><td>Alternate database</td><td>SQL Server 2000 (<code>Profile=SQLSERVER</code>)</td><td>Same schema and code; scripts exist, <strong>never run</strong>.</td></tr>
+            <tr><td>Schema</td><td>54 tables generated from one Python definition for both dialects</td><td><a href="../../tools/schema_def.py">schema_def.py</a> &middot; <a href="../../database/jet/schema.sql">Jet DDL</a> &middot; <a href="../../database/sqlserver/schema.sql">SQL Server DDL</a></td></tr>
+            <tr><td>Seed data</td><td>Deterministic fake data (customers, products, stock, users, roles)</td><td><a href="../../tools/generate_seed.py">generate_seed.py</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Authentication</h3>
+      <ul>
+        <li>Users, roles and permissions are rows in the database (<code>APP_USER</code>, <code>APP_ROLE</code>, <code>ROLE_PERMISSION</code>, <code>USER_ROLE</code>). The sign-in dialog calls the facade, which checks <code>MD5(salt + password)</code>.</li>
+        <li>Demo accounts use the fake password <code>Demo#2001</code>. The seeded <code>admin</code> hash is checked by a unit test and by the database script.</li>
+        <li>Permissions are enforced in the business DLL; the UI only greys out menu items.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Build and operational considerations</h2>
+      <ul>
+        <li>Building needs Visual Studio 2022 (or Build Tools) with the C++ workload and the <em>C++ MFC for latest v143 build tools</em> component. <code>scripts\install-tools.ps1</code> and <code>repair-tools.ps1</code> install them; a first attempt installed the wrong workload id for Build Tools and had to be repaired.</li>
+        <li>The Jet 4.0 provider and ODBC driver are 32-bit, so every program is built as Win32 and the database script restarts itself in 32-bit PowerShell.</li>
+        <li>Jet is a file-sharing engine: fine for a demo or a few users on a reliable LAN, not for a WAN or many writers. See the network matrix.</li>
+        <li>Nothing has been tested with the real Visual C++ 6.0 compiler, on Windows 2000 or XP, or against SQL Server 2000. See the known-limitations document.</li>
+        <li>The client application (MdmsClient) has never been compiled or run. The three DLLs and the test program have been built and tested on the owner's PC; the client was written afterwards, so its first build may show compiler errors.</li>
+      </ul>
+      <div class="note"><strong>Scope of this report:</strong> based on repository source and configuration plus the build and test results reported by the project owner (63 unit tests passing, database creation passing). It is not a security audit, a performance test, or a run of the client application.</div>
+    </section>
+
+    <section>
+      <h2>Key source files</h2>
+      <ul>
+        <li><a href="../../MdmsClient/MdmsClient.cpp">MdmsClient.cpp</a> &mdash; start-up order, modal sign-in loop, screen opening.</li>
+        <li><a href="../../MdmsClient/MainFrm.cpp">MainFrm.cpp</a> &mdash; MDI window, status bar, idle sign-out, permission-aware menus.</li>
+        <li><a href="../../MdmsBusiness/Services/ClientFacade.cpp">ClientFacade.cpp</a> &mdash; the only entry point from the UI to data.</li>
+        <li><a href="../../MdmsBusiness/Services/AuthService.cpp">AuthService.cpp</a> &mdash; login, lockout, password change.</li>
+        <li><a href="../../MdmsData/Connection/DbConnection.cpp">DbConnection.cpp</a> &mdash; ODBC connection, Jet driver fallback, nested transactions.</li>
+        <li><a href="../../MdmsBusiness/Rules/CreditPolicy.cpp">CreditPolicy.cpp</a> &mdash; credit decision and pricing precedence rules.</li>
+        <li><a href="../../tools/schema_def.py">schema_def.py</a> &mdash; single source of the database schema.</li>
+        <li><a href="../../scripts/setup-all.ps1">setup-all.ps1</a> &mdash; create database, build, run tests.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>Meridian DMS &middot; technology stack &middot; Source-based report generated by tools/generate_reports.py</footer>
+</body>
+</html>

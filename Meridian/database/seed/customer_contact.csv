@@ -1,0 +1,26 @@
+ContactId,CustomerId,FullName,JobTitle,Phone,Email,IsPrimary
+1,1,Alex Doe,Purchasing,(312) 555-2000,purchasing@apex.example,1
+2,2,Sam Roe,Purchasing,(214) 555-2001,purchasing@brightway.example,1
+3,3,Pat Kim,Purchasing,(404) 555-2002,purchasing@cardinal.example,1
+4,4,Lee Fox,Purchasing,(303) 555-2003,purchasing@delta.example,1
+5,5,Alex Doe,Purchasing,(614) 555-2004,purchasing@eastside.example,1
+6,6,Sam Roe,Purchasing,(602) 555-2005,purchasing@foxglove.example,1
+7,7,Pat Kim,Purchasing,(901) 555-2006,purchasing@granite.example,1
+8,8,Lee Fox,Purchasing,(402) 555-2007,purchasing@harbor.example,1
+9,9,Alex Doe,Purchasing,(312) 555-2008,purchasing@ironwood.example,1
+10,10,Sam Roe,Purchasing,(214) 555-2009,purchasing@juniper.example,1
+11,11,Pat Kim,Purchasing,(404) 555-2010,purchasing@keystone.example,1
+12,12,Lee Fox,Purchasing,(303) 555-2011,purchasing@lakeshore.example,1
+13,13,Alex Doe,Purchasing,(614) 555-2012,purchasing@maple.example,1
+14,14,Sam Roe,Purchasing,(602) 555-2013,purchasing@northgate.example,1
+15,15,Pat Kim,Purchasing,(901) 555-2014,purchasing@oakridge.example,1
+16,16,Lee Fox,Purchasing,(402) 555-2015,purchasing@pinnacle.example,1
+17,17,Alex Doe,Purchasing,(312) 555-2016,purchasing@quarry.example,1
+18,18,Sam Roe,Purchasing,(214) 555-2017,purchasing@redline.example,1
+19,19,Pat Kim,Purchasing,(404) 555-2018,purchasing@summit.example,1
+20,20,Lee Fox,Purchasing,(303) 555-2019,purchasing@tri-county.example,1
+21,21,Alex Doe,Purchasing,(614) 555-2020,purchasing@union.example,1
+22,22,Sam Roe,Purchasing,(602) 555-2021,purchasing@valley.example,1
+23,23,Pat Kim,Purchasing,(901) 555-2022,purchasing@westfield.example,1
+24,24,Lee Fox,Purchasing,(402) 555-2023,purchasing@yellowpine.example,1
+25,25,Alex Doe,Purchasing,(312) 555-2024,purchasing@zenith.example,1

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Domain">
+      <UniqueIdentifier>{4B26CE13-B0E4-521F-8326-C96843ED31D5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Exceptions">
+      <UniqueIdentifier>{1687B3DE-BF2C-557D-A407-819919DB453C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Infrastructure">
+      <UniqueIdentifier>{80E11C8C-3D38-5369-A9B1-73CBE55D43ED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\MdmsCommon\Domain\Entities.cpp">
+      <Filter>Domain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Exceptions\MdmsException.cpp">
+      <Filter>Exceptions</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\Crypto.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\CsvFile.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\EventHub.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\Logger.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\MdmsConfig.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\Infrastructure\MdmsUtil.cpp">
+      <Filter>Infrastructure</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\MdmsCommon\MdmsCommon.cpp" />
+    <ClCompile Include="..\..\MdmsCommon\StdAfx.cpp" />
+    <ClInclude Include="..\..\MdmsCommon\Compat2001.h" />
+    <ClInclude Include="..\..\MdmsCommon\Domain\Entities.h">
+      <Filter>Domain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Exceptions\MdmsException.h">
+      <Filter>Exceptions</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\Crypto.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\CsvFile.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\EventHub.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\Logger.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\MdmsConfig.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\Infrastructure\MdmsUtil.h">
+      <Filter>Infrastructure</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\MdmsCommon\MdmsConstants.h" />
+    <ClInclude Include="..\..\MdmsCommon\MdmsErrors.h" />
+    <ClInclude Include="..\..\MdmsCommon\MdmsMessages.h" />
+    <ClInclude Include="..\..\MdmsCommon\StdAfx.h" />
+  </ItemGroup>
+</Project>

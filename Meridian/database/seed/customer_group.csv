@@ -1,0 +1,5 @@
+GroupId,Code,Name,DiscountPct
+1,RETAIL,Retail stores,0
+2,CONTRACT,Contractors,0.03
+3,INDUST,Industrial accounts,0.05
+4,GOVT,Government / education,0.04
